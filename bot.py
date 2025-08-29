@@ -3,11 +3,11 @@ import os
 from aiogram import Bot, Dispatcher, types
 from aiogram.utils import executor
 
-API_TOKEN = os.getenv("API_TOKEN")
+API_TOKEN = 8368886272:AAHMMmfQcxZKWobgWXnjbGvMtb46oPvD5A4
 
 logging.basicConfig(level=logging.INFO)
 
-bot = Bot(token=API_TOKEN)
+bot = Bot(token=8368886272:AAHMMmfQcxZKWobgWXnjbGvMtb46oPvD5A4)
 dp = Dispatcher(bot)
 
 # Главное меню
